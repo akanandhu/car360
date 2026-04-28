@@ -1,0 +1,23 @@
+{
+  "name": "car360",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/akanandhu/car360#readme",
+  "bugs": {
+    "url": "https://github.com/akanandhu/car360/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akanandhu/car360.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.6"
+  }
+}
